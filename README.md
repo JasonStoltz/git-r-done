@@ -1,9 +1,6 @@
 # git-r-done
 
-Git shorthands for zsh.
-
-- NOTE: This is mainly a personal project, but I use it every day so it gets tested pretty thoroughly. Feel free to use or contribute.
-- NOTE: I didn't know about [https://github.com/ohmyzsh/ohmyzsh/tree/master](https://github.com/ohmyzsh/ohmyzsh/tree/master) when I started this. It's quite similar.
+Git shorthand for zsh
 
 These follow certain [CONVENTIONS.md](CONVENTIONS.md) meant to save time and thinking:
 - Super concise: `g`, `gc`, etc.
