@@ -2,7 +2,7 @@
 
 Git shorthand for zsh
 
-These follow certain [CONVENTIONS.md](CONVENTIONS.md) meant to save time and thinking:
+These follow [CONVENTIONS.md](CONVENTIONS.md) meant to save time and thinking:
 - Super concise: `g`, `gc`, etc.
 - More chars, more detail. `g`, `gg`, `ggg`
 - Undo most anything by adding a "u": `gc` and `gcu`
